@@ -101,7 +101,7 @@ export default function App() {
     {page === 1 && <section className="page page-one">
       <div className="sticker" aria-hidden="true">🐈‍⬛<span>❤️</span></div>
       <div className="invite-card">
-        <div className="under-glass"><div className="eyebrow">У меня есть вопрос…</div><h1>Пойдёшь со мной<br/>на свидание?</h1><p>Проведи пальцем по стеклу 💭</p>
+        <div className="under-glass"><div className="eyebrow">У меня есть вопрос…</div><h1>Сонь ты пойдёшь со мной<br/>на свидангадэм?</h1><p>Проведи пальцем по стеклу 💭</p>
           <div className="answers"><button className="yes-button" onClick={() => setPage(2)}>Да <span>♥</span></button>
             {showNo && <button className="no-button" style={{ transform: `translate(${noPos.x}px, ${noPos.y}px)` }} onPointerEnter={moveNo} onTouchStart={(e) => { e.preventDefault(); moveNo(); }} onClick={moveNo}>Нет 🙈</button>}</div>
         </div>
